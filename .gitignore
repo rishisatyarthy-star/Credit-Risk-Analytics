@@ -1,0 +1,21 @@
+
+# R / RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# SQLite generated databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.tmp
+*.log
+
+# Generated outputs
